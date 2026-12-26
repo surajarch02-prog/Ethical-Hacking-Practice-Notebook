@@ -13,19 +13,18 @@ A structured journal for learning ethical hacking: concise cheatsheets, reusable
 
 | Section | What is inside |
 |---|---|
+| [Journal](journal/README.md) | The main notebook, parts 00 to 16 |
+| [Master Learning Roadmap](journal/00-learning-framework/03-master-learning-roadmap.md) | Phases 00 to 14 |
 | [Ethics and Scope](docs/ethics-and-scope.md) | Rules to follow before any test |
 | [Lab Setup](docs/lab-setup.md) | Android, Termux and Kali NetHunter environment |
-| [Learning Roadmap](docs/learning-roadmap.md) | Topics and progress checklist |
 | Cheatsheets | [Linux](cheatsheets/linux.md), [Networking](cheatsheets/networking.md), [Nmap](cheatsheets/nmap.md), [Web testing](cheatsheets/web-testing.md) |
-| [Labs](labs/README.md) | One report for each practical exercise |
-| [Notes](notes/README.md) | Daily learning journal |
 | Templates | [Lab report](templates/lab-report.md), [Daily note](templates/daily-note.md) |
 
 ## Workflow
 
 1. **Scope:** confirm the target is yours, a lab, or explicitly permitted.
 2. **Practice:** run the exercise and note each command.
-3. **Record:** copy a template into `labs/` or `notes/`.
+3. **Record:** copy a template into the matching `journal/` part.
 4. **Clean:** remove IP addresses, tokens, passwords and personal data.
 5. **Commit:** one topic per commit with a clear message.
 
@@ -33,10 +32,9 @@ A structured journal for learning ethical hacking: concise cheatsheets, reusable
 
 ```text
 .
+├── journal/       Notebook parts 00 to 16
 ├── cheatsheets/   Quick command references
-├── docs/          Ethics, setup and roadmap
-├── labs/          Practical lab reports
-├── notes/         Daily learning notes
+├── docs/          Ethics and lab setup
 └── templates/     Reusable report formats
 ```
 
