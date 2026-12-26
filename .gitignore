@@ -1,35 +1,26 @@
-# Gradle files
-.gradle/
-build/
-.kotlin/
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+id_rsa*
+id_ed25519*
 
-# Local configuration file (sdk path, etc)
-local.properties
+# Captures and scan output (may hold sensitive data)
+*.pcap
+*.pcapng
+*.cap
+*.nmap
+*.gnmap
+*.burp
+scans/
+loot/
 
-# Log/OS Files
+# Logs, editor and OS files
 *.log
-
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
-
-# IntelliJ
-*.iml
+*.swp
+*~
+.DS_Store
 .idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
-*.jks
-*.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
+.vscode/
